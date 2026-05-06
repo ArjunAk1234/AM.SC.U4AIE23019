@@ -1,0 +1,6 @@
+.env
+/logging_middleware/.env
+/notification_app_be/.env
+/logging_middleware/node_modules
+/notification_app_be/node_modules
+
